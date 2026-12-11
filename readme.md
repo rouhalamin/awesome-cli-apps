@@ -446,7 +446,7 @@ See [plaintextaccounting.org](https://plaintextaccounting.org) for a great overv
 - [xxh](https://github.com/xxh/xxh) - Bring your favorite shell wherever you go through SSH.
 
 ### Network Utilities
-
+- [easyli](https://github.com/rouhalamin/easyli) - All-in-one interactive CLI framework for automating Linux system administration and network tasks.
 - [get-port-cli](https://github.com/sindresorhus/get-port-cli) - Get an available port.
 - [is-reachable-cli](https://github.com/beatfreaker/is-reachable-cli) - Check if hostnames are reachable or not.
 - [acmetool](https://github.com/hlandau/acmetool) - Automatic certificate acquisition for ACME (Let's Encrypt).
